@@ -1,1 +1,5 @@
 Q\Seizure\Wear\ClaudiaController.class
+Q\Seizure\Wear\repository\EventoCrisisRepository.class
+Q\Seizure\Wear\controller\EventoCrisisController.class
+Q\Seizure\Wear\model\EventoCrisis.class
+Q\Seizure\Wear\service\EventoCrisisService.class

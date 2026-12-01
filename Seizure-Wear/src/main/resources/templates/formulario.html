@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Evento de crisis</title>
+</head>
+<body>
+    <h1>Evento de crisis</h1>
+    <form th:action="@{/eventos/guardar}" th:object="${evento}" method="post">
+        <input type="hidden" th:field="*{id}">
+        <p>
+            <label>Fecha y hora:</label>
+            <input type="datetime-local" th:field="*{fechaHora}">
+        </p>
+        <p>
+            <label>Duración (segundos):</label>
+            <input type="number" th:field="*{duracion}">
+        </p>
+        <p>
+            <label>Gravedad:</label>
+            <select th:field="*{gravedad}">
+                <option value="BAJA">BAJA</option>
+                <option value="MEDIA">MEDIA</option>
+                <option value="ALTA">ALTA</option>
+            </select>
+        </p>
+        <button type="submit">Guardar</button>
+        <a href="/eventos">Cancelar</a>
+    </form>
+</body>
+</html>

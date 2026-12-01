@@ -5,6 +5,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import java.time.LocalDateTime; 
+import org.springframework.format.annotation.DateTimeFormat;
 
 @Entity
 public class EventoCrisis{
@@ -13,6 +14,7 @@ public class EventoCrisis{
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id; 
     
+    @DateTimeFormat(iso = DateTimeFormat.ISO.DATE_TIME)
     private LocalDateTime fechaHora;
     private int duracion; 
     private String gravedad; 

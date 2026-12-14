@@ -1,0 +1,7 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+Seizure-Wear,Q.Seizure.Wear.model,EventoCrisis,0,31,0,0,0,9,0,9,0,9
+Seizure-Wear,Q.Seizure.Wear.controller,EventoCrisisController,43,6,2,0,11,3,6,1,5,1
+Seizure-Wear,Q.Seizure.Wear.controller,EventoCrisisWebController,50,6,0,0,12,3,6,1,6,1
+Seizure-Wear,Q.Seizure.Wear,SeizureWearApplication,5,3,0,0,2,1,1,1,1,1
+Seizure-Wear,Q.Seizure.Wear,ClaudiaController,2,3,0,0,1,1,1,1,1,1
+Seizure-Wear,Q.Seizure.Wear.service,EventoCrisisService,0,61,0,2,0,15,0,8,0,7
